@@ -1,0 +1,2 @@
+{"created_at_ms":1776098869131,"model":"openai/qwen2.5-coder","session_id":"session-1776098869132-0","type":"session_meta","updated_at_ms":1776098869131,"version":1,"workspace_root":"/workspace"}
+{"message":{"blocks":[{"text":"Say hello and confirm you can see the files in this directory.","type":"text"}],"role":"user"},"type":"message"}
